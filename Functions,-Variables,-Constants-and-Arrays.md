@@ -27,7 +27,7 @@
 > 
 
 **drawImg:** <br>
-> 
+> Set up function to draw images onto canvas
 
 **gradientSmooth:** <br>
 >
@@ -78,16 +78,33 @@
 > 
 
 
-
-
-
-
-
 ***
 
 
 # Variables
 
+      var canvas, ctx;
+
+      var screenstate = ["Fullscreen ON","Windowed ON"];
+      var fullScreen = true;
+      var maxscreensize;
+      var windowsize;
+
+      var player = new rigidBody(0.5,0,1,1,0,-5,0.1);
+      var maxrotspeed;;
+      var maxverticalspeed;
+      var playermovespeed;
+      var playerJumpSpeed;
+
+      var mapImage = new Image(); // Using optional size for image
+      mapImage.src = 'img/map.png';
+      var mapImageBackground = new Image(); // Using optional size for image
+      mapImageBackground.src = 'img/backGround.png';
+      var skyImage = new Image(); // Using optional size for image
+      skyImage.src = 'img/sky.png';
+
+
+      var framesPerSecond;
 
 
 ***
@@ -95,9 +112,24 @@
 
 # Constants
 
+     const UPKEY; <br>
+     const DOWNKEY; <br>
+     const LEFTKEY; <br>
+     const RIGHTKEY; <br>
+
 
 
 ***
 
 
 # Arrays
+
+    var blocks = [];
+    var boxColliders = [];
+    var mappos = [];
+
+
+    var cameraOffset = {};
+    var line = {};
+    var line2 = {}
+
