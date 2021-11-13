@@ -6,22 +6,22 @@
 > Defines canvas and important variables for game setup. 
 
 **checkSize:** <br>
-> 
+> Checks the current size of the user's browser.
 
 **changeWindowSize:** <br>
-> 
+> Button to open up the changeScreen function.
 
 **changeScreen:** <br>
-> 
+> Changes the users screen width and height to any of the set resolutions they picked (768x600 etc)
 
 **startGame:** <br>
-> 
+> Runs when the page loads, creating the Menu screen and the key codes to select options.
 
 **resizeCanvas:** <br>
-> 
+> Changes the canvas width and height to the resolution the user set in changeScreen function.
 
 **goFullScreen:** <br>
-> 
+> If the full screen option is selected it will request the browser to go full screen.
 
 **mainloop:** <br>
 > 
