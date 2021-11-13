@@ -77,6 +77,31 @@
 **drawSquare:** <br>
 > 
 
+## RigidBody Js file
+
+**constructor(worldx, worldy,width, heigh, xSpeed, ySpeed, rotSpeed, friction, colour, mass, angle, bounciness, maxspeed, areachecksize , gravity)** <br>
+> Stores the variables for defining the player's character.
+
+**physics:** <br>
+> All the physics related functions and if statements for the player's square including rotation, friction, angle, bounce and collisions.
+
+**speedLimit:** <br>
+> Sets the max speed limit for the player in order to not break the game.
+
+**draw:** <br>
+> Setup function for drawing the player onto canvas.
+
+**lineBounceInteraction:** <br>
+> Calculates the reaction (collisions) between the lines (floor, walls) and player and runs it.
+
+**collision:** <br>
+> 
+
+
+
+
+
+
 
 ***
 
@@ -95,6 +120,31 @@
       var maxverticalspeed;
       var playermovespeed;
       var playerJumpSpeed;
+
+      let velocityPerpendicular;
+      let horisontaltoboxvelocity;
+      let _pDown;
+
+      let linearEnergyTransferRatio;
+      let rotationMomentumTransfered;
+      let c_p =;
+      
+      let anglelline;
+      let pointNow;
+      let anglecheck;
+
+      let maxloops;
+      let testThis = JSON.parse(JSON.stringify(this));
+
+
+
+      let _w;
+      let rot_v;
+      let _L;
+      let _I;
+
+      var newtotalV;
+      var newvelocityangle;
 
       var mapImage = new Image(); // Using optional size for image
       mapImage.src = 'img/map.png';
@@ -132,4 +182,5 @@
     var cameraOffset = {};
     var line = {};
     var line2 = {}
+    let check = [];
 
