@@ -1,5 +1,5 @@
--General Gameplay, rules
+<p>
 
-Planning
 
-Notes that show that the game plan was modified
+
+</p>
