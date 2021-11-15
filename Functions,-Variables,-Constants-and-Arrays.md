@@ -194,31 +194,31 @@
 
         //game
         var framesPerSecond;
-        var timelimit;
+        var timeLimit;
         
         //player
         var player;
-        var maxrotspeed;
-        var maxverticalspeed;
-        var playermovespeed;
+        var maxRotSpeed;
+        var maxVerticalSpeed;
+        var playerMoveSpeed;
         var playerJumpSpeed;
-        var currentcheckpoint;
+        var currentCheckpoint;
         
         //player controlls
         var vertical;
         var horisontal;
-        var rkeypressed;
+        var rKeyPressed;
 
         //replay vars
         var chosenReplayDifficulty;
         
         //data vars
-        var savedreplay;
-        var replaycounter;
+        var savedReplay;
+        var replayCounter;
         var difficulty;
-        var gamestate;
-        var changename;
-        var tempnameholder;
+        var gameState;
+        var changeName;
+        var tempNameHolder;
 
         //images
         var mapImage;
@@ -230,14 +230,14 @@
 
 # Constants
 
-        const WUPKEY;
-        const SDOWNKEY;
-        const ALEFTKEY;
-        const DRIGHTKEY;
-        const UPKEY;
-        const DOWNKEY;
-        const LEFTKEY;
-        const RIGHTKEY;
+        const wUpKey;
+        const sDownKey;
+        const aLeftKey;
+        const dRightKey;
+        const upKey;
+        const downKey;
+        const leftKey;
+        const rightKey;
 
 
 
@@ -245,15 +245,15 @@
 
 
 # Arrays
-        var deathblocks = [];
+        var deathBlocks = [];
         var scores = [];
         var replay = [];
         var replays = [];
-        var backgroundobjects = [];
-        var mappos = [];
+        var backgroundObjects = [];
+        var mapPos = [];
         var user = {};
         var cameraOffset = {};
-        var screenstate = [];
-        var maxscreensize;
-        var windowsize;
+        var screenState = [];
+        var maxScreenSize;
+        var windowSize;
 
