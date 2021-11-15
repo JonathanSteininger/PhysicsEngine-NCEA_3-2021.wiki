@@ -5,16 +5,16 @@
 **window.onload** <br>
 > sets maxscreensize to browser dimensions, and sets windowsize to screen dimensions.
 
-**checksize** <br>
+**checkSize** <br>
 > if the size of the browser was changed, variable maxscreensize will adjust to it.
 
 **changeWindowSize** <br>
 > will change winowsize variable to the width and height selected. default is the size of the browser.
 
-**changescreen** <br>
+**changeScreen** <br>
 > toggles the end-result of the screen state from full-screen to windowed.
 
-**startgame** <br>
+**startGame** <br>
 > function that will start the game. setinterval  mainloop. and set the canvas size to the one set before this function ran.
 
 **addEventListener("keyup", function (evt){** <br>
@@ -38,19 +38,19 @@
 **runReplay()** <br>
 > plays the replay selected
 
-**drawdeathscreen** <br>
+**drawDeathScreen** <br>
 > draws the death screen
 
 **drawFinishScreen** <br>
 > draws the finish screen
 
-**drawReplayselectionscreen** <br>
+**drawReplaySelectionScreen** <br>
 > draws the replay selection screen
 
 **drawMenueScreen** <br>
 > draws the menu screen
 
-**drawsettings** <br>
+**drawSettings** <br>
 > draws the settings screen
 
 **drawPauseScreen** <br>
@@ -59,7 +59,7 @@
 **buttons** <br>
 > runs the hover and click detection for all buttons
 
-**startreplay** <br>
+**startReplay** <br>
 > starts the replay and sets gamestate to replay
 
 **death** <br>
@@ -68,10 +68,10 @@
 **respawn** <br>
 > respawns the player
 
-**makephysicsBackgroundobject** <br>
+**makePhysicsBackgroundObject** <br>
 > makes the menu physics objects
 
-**randomcolour** <br>
+**randomColour** <br>
 > returns a random colour
 
 **gameSetup** <br>
@@ -83,7 +83,7 @@
 **saveReplay** <br>
 > saves your replay
 
-**namerecorder** <br>
+**nameRecorder** <br>
 > records your imputs and changes a name variable
 
 **getMousePos** <br>
@@ -95,7 +95,7 @@
 **aY** <br>
 > returns the x position in the world using the canvas x position
 
-**collisionsbetweenline** <br>
+**collisionsBetweenLine** <br>
 > detects if 2 lines are colliding
 
 **similtaniouseY** <br>
@@ -104,7 +104,7 @@
 **trigH** <br>
 > returns the Hypotenuse of a right angle triangle
 
-**gradientssmooth** <br>
+**gradientsSmooth** <br>
 > returns the gradient of a line
 
 **returnAngleFromGrad** <br>
@@ -128,7 +128,7 @@
 **rotate** <br>
 > returns the new point location from a distance, rotating point, and a angle
 
-**timercolour** <br>
+**timerColour** <br>
 > returns the timer colour based
 
 **playerColour** <br>
@@ -160,7 +160,7 @@
 
 ## RigidBody Js file
 
-**constructor(worldx = 0, worldy = 0, width = 1, height = 1, xSpeed = 0, ySpeed = 0, rotSpeed = 0, camera = false, friction = 0.7, colour = "rgba(255,0,0,1)", mass = width * height, angle = 0, bounciness = 0.9, gravity = 9.81, checks = 10, borderwidth = 0)** <br>
+**constructor(worldx, worldy, width, height, xSpeed, ySpeed, rotSpeed, camera, friction, colour, mass, angle, bounciness, gravity, checks, borderwidth)** <br>
 > Stores the variables for defining physics objects.
 
 **physics:** <br>
@@ -194,7 +194,7 @@
 
         //game
         var framesPerSecond;
-        var timelimit =;
+        var timelimit;
         
         //player
         var player;
