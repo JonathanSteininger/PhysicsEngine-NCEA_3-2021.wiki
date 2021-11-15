@@ -3,7 +3,7 @@
 ## Html file
 
 **window.onload** <br>
-> sets maxscreensize to bworser dimensions, and sets windowsize to screen dimensions.
+> sets maxscreensize to browser dimensions, and sets windowsize to screen dimensions.
 
 **checksize** <br>
 > if the size of the browser was changed, variable maxscreensize will adjust to it.
@@ -190,81 +190,54 @@
 # Variables
 
         //optionsbox
-        var screenstate = ["Fullscreen ON", "Windowed ON"];
-        var fullScreen = true;
-        var maxscreensize;
-        var windowsize;
+        var fullScreen;
 
         //game
-        var backgroundobjects = [];
-        var framesPerSecond = 60;
-        var timelimit = 6 * 60;
-        var deathblocks = [];
+        var framesPerSecond;
+        var timelimit =;
         
         //player
         var player;
-        var maxrotspeed = 10;
-        var maxverticalspeed = 10;
-        var playermovespeed = 10;
-        var playerJumpSpeed = 4;
-        var currentcheckpoint = 0;
+        var maxrotspeed;
+        var maxverticalspeed;
+        var playermovespeed;
+        var playerJumpSpeed;
+        var currentcheckpoint;
         
         //player controlls
-        var vertical = 0;
-        var horisontal = 0;
-        var rkeypressed = false;
+        var vertical;
+        var horisontal;
+        var rkeypressed;
 
         //replay vars
-        var replay = [];
-        var replays = [];
-        var chosenReplay = [
-          [0, 0, false]
-        ];
-        var chosenReplayDifficulty = "easy";
+        var chosenReplayDifficulty;
         
         //data vars
-        var savedreplay = false;
-        var replaycounter = 0;
-        var difficulty = "easy";
-        var mouse = [0, 0];
-        var gamestate = "menu";
-        var changename = false;
-        var tempnameholder = "";
-        var scores = [];
-        var user = {
-          name: "Player",
-          time: 0
-        }
-
-        //camera
-        var cameraOffset = {
-          x: 0,
-          y: 0,
-          scale: 60
-        };
+        var savedreplay;
+        var replaycounter;
+        var difficulty;
+        var gamestate;
+        var changename;
+        var tempnameholder;
 
         //images
-        var mappos = [-17, -70];
-        var mapImage = new Image(); // Using optional size for image
-        mapImage.src = 'img/map.png';
-        var mapImageBackground = new Image(); // Using optional size for image
-        mapImageBackground.src = 'img/backGround.png';
-        var skyImage = new Image(); // Using optional size for image
-        skyImage.src = 'img/sky.png';
+        var mapImage;
+        var mapImageBackground;
+        var skyImage;
 
 ***
 
 
 # Constants
 
-        const WUPKEY = 87;
-        const SDOWNKEY = 83;
-        const ALEFTKEY = 65;
-        const DRIGHTKEY = 68;
-        const UPKEY = 38;
-        const DOWNKEY = 40;
-        const LEFTKEY = 37;
-        const RIGHTKEY = 39;
+        const WUPKEY;
+        const SDOWNKEY;
+        const ALEFTKEY;
+        const DRIGHTKEY;
+        const UPKEY;
+        const DOWNKEY;
+        const LEFTKEY;
+        const RIGHTKEY;
 
 
 
@@ -277,17 +250,10 @@
         var replay = [];
         var replays = [];
         var backgroundobjects = [];
-        var mappos = [-17, -70];
-        var user = {
-          name: "Player",
-          time: 0
-        }
-        var cameraOffset = {
-          x: 0,
-          y: 0,
-          scale: 60
-        };
-        var screenstate = ["Fullscreen ON", "Windowed ON"];
+        var mappos = [];
+        var user = {};
+        var cameraOffset = {};
+        var screenstate = [];
         var maxscreensize;
         var windowsize;
 
